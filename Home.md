@@ -63,6 +63,9 @@
 
 - Detach VHD
   > diskpart
+
   > diskpart> select vdisk file="C:\WinPE.vhdx"
+
   > diskpart> detach vdisk
+
   > diskpart> exit
