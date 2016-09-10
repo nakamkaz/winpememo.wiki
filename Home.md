@@ -40,3 +40,29 @@
 
 - Create bootable ISO 
   >  MakeWinPEMedia /ISO "%PE_BASE%" %PE_BASE%\bootable_pe.iso
+
+
+- Create a VHD volume as V: drive 
+  > diskpart
+
+  > diskpart> create vdisk file="C:\WinPE.vhdx" maximum=1000
+
+  > diskpart> attach vdisk
+
+  > diskpart> create partition primary
+
+  > diskpart> assign letter=V
+
+  > diskpart> format fs=ntfs quick
+
+  > diskpart> exit
+
+- Write PE to VHD as USB Bootable Image.
+
+  > MakeWinPEMedia /UFD %PE_BASE% V:
+
+- Detach VHD
+  > diskpart
+  > diskpart> select vdisk file="C:\WinPE.vhdx"
+  > diskpart> detach vdisk
+  > diskpart> exit
