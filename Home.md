@@ -34,7 +34,9 @@
 
   > Dism /Unmount-Image /MountDir:"%PE_MOUNT%" /commit
 
-- Create UFD image to USB Flash drive('F:')
+- Create bootable UFD image to USB Flash drive('F:')
 
   > MakeWinPEMedia /UFD %PE_BASE% F:
 
+- Create bootable ISO 
+  >  MakeWinPEMedia /ISO "%PE_BASE%" %PE_BASE%\bootable_pe.iso
