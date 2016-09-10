@@ -1,9 +1,14 @@
 
 [https://technet.microsoft.com/ja-jp/library/hh824972.aspx](https://technet.microsoft.com/ja-jp/library/hh824972.aspx)
 
+- Environments
+
 > set PE_BASE=C:\temp\pework
+
 > set PE_WIM=%PE_BASE%\media\sources\boot.wim
+
 > set PE_MOUNT=%PE_BASE%\mount
+
 
 - Create PE for AMD64
  > copype amd64 %PE_BASE%
